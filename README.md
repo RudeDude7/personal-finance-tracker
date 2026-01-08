@@ -31,6 +31,9 @@ To view the app locally:
 2. url
    open your browser and visit - http://localhost:8080/
 
+## Live Demo
+Check out the app live here: [Personal Finance Tracker](https://personal-finance-tracker-green-seven.vercel.app/auth)
+
 ## Future Improvements
 - **Public Deployment:** Host the app online for easy access.  
 - **Advanced Analytics & Insights:** Add trend analysis, spending forecasts, and AI-based suggestions.  
