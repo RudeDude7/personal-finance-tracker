@@ -1,73 +1,39 @@
-# Welcome to your Lovable project
+# Personal Finance Tracker
 
-## Project info
+A web application designed to help users track expenses, visualize spending patterns, and improve financial habits through data-driven insights. The app is targeted for students and early earners who want to manage their money effectively.
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+## Features
+- User authentication (login & registration)
+- Expense and income tracking with category-wise breakdown
+- Interactive graphs and analytics for monthly expenses and savings
+- Debt and credit card tracking with due date reminders
+- Savings goals management with fund transfer between accounts
+- Financial habit improvement content (articles and podcasts)
+- Responsive and modern UI
 
-## How can I edit this code?
-
-There are several ways of editing your application.
-
-**Use Lovable**
-
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
-
-Changes made via Lovable will be committed automatically to this repo.
-
-**Use your preferred IDE**
-
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
-
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
-
-Follow these steps:
-
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
-
-**Edit a file directly in GitHub**
-
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
-
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
+## Tech Stack
+- React + TypeScript
 - Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+- TailwindCSS
+- ShadCN UI
+- Supabase (for backend and database)
 
-## How can I deploy this project?
+## AI Usage & Contribution
+The initial scaffolding and some UI components were AI-assisted using Lovable.  
+All core business logic, integrations, features, and considerable lines of code were **written and implemented manually** by me.  
+This ensures full ownership of the project while leveraging AI ethically for initial structure and design ideas.
 
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
+## Running Locally
+To view the app locally:
+1. bash
+   npm install
+   npm run dev
+2. url
+   open your browser and visit - http://localhost:8080/
 
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+## Future Improvements
+- **Public Deployment:** Host the app online for easy access.  
+- **Advanced Analytics & Insights:** Add trend analysis, spending forecasts, and AI-based suggestions.  
+- **Notifications & Alerts:** Remind users of bill due dates, savings goals, and overspending.  
+- **Mobile Optimization:** Make the app mobile-friendly or convert it into a Progressive Web App.  
+- **Export & Reports:** Allow exporting of transaction summaries and financial reports.
